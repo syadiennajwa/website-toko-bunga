@@ -1,0 +1,84 @@
+body{
+font-family: Arial, sans-serif;
+background-color:pink;
+}
+
+.navbar{
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+font-weight:bold;
+}
+
+.section{
+padding:60px 0;
+}
+
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+footer{
+background:pink;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+#topBtn{
+display:none;
+position:fixed;
+bottom:20px;
+right:20px;
+}
+
+.about-box{
+background-color: white;
+padding: 50px;
+border-radius: 10px;
+margin-top: 40px;
+text-align: center;
+}
+
+.about-box p{
+text-align: center;
+max-width: 800px;
+margin: auto;
+}
+
+.ul{
+list-style: none;
+padding-left: 0;
+}
+
+.li{
+margin-bottom: 10px;
+}
+
+.rounded-circle{
+display: block;
+margin: auto;
+}
